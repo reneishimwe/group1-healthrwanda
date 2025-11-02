@@ -15,7 +15,7 @@ services:
     environment:
       MYSQL_ROOT_PASSWORD: rootpassword
       MYSQL_DATABASE: group1_shareride_db
-      MYSQL_USER: group1_user
+      MYSQL_USER: root
       MYSQL_PASSWORD: group1_password
     ports:
       - "3306:3306"
